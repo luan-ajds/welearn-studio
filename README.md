@@ -36,3 +36,9 @@ npm.cmd run test:ui
 ```
 
 回归覆盖零分跳过、历史待核验、提交响应丢失、重启后防重提、实测题量上限及账号和课程隔离。界面测试使用独立临时数据。
+
+## Privacy policy
+
+WeLearn Studio stores account labels, course links, task state, and run logs on the user's device. Sign-in sessions are temporary unless the user chooses to store them using Windows encryption. The Windows installer uses `%LOCALAPPDATA%\WeLearn Studio\Data` by default, and uninstalling preserves that directory.
+
+The app connects to WE Learn and the services used by its sign-in and courseware pages when the user performs course-related actions. WeLearn Studio does not send telemetry or upload local records to the project maintainers.
