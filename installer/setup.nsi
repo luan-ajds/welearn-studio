@@ -10,6 +10,7 @@ SetCompressor /SOLID lzma
 SetCompressorDictSize 32
 VIProductVersion "${APP_VERSION}.0"
 VIAddVersionKey "ProductName" "WeLearn Studio"
+VIAddVersionKey "ProductVersion" "${APP_VERSION}"
 VIAddVersionKey "FileDescription" "WeLearn Studio Installer"
 VIAddVersionKey "FileVersion" "${APP_VERSION}"
 
