@@ -1,0 +1,18 @@
+diff --git a/engine/serial/site.mjs b/engine/serial/site.mjs
+--- a/engine/serial/site.mjs
++++ b/engine/serial/site.mjs
+@@ -11,11 +11,10 @@ const pickerSelector = '.optionsPicker.visible';
+ const matchingSelector = 'et-matching:visible';
+ 
+ export async function launchBrowser(headless) {
+   const options = { headless, args: ['--autoplay-policy=no-user-gesture-required'] };
+-  try {
+-    return await chromium.launch({ ...options, channel: 'chrome' });
+-  } catch {
+-    return chromium.launch(options);
++  for (const channel of ['chrome', 'msedge']) {
++    try { return await chromium.launch({ ...options, channel }); } catch {}
+   }
++  return chromium.launch(options);
+ }
+ 
