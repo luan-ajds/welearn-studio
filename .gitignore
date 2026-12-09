@@ -1,0 +1,17 @@
+node_modules/
+.runtime/
+.mimocode/
+src/renderer/dist/
+test-results/
+*.log
+.env
+.env.*
+!.env.example
+*.enc
+*.key
+*.pem
+*.p12
+*.pfx
+/resources/answers-a.json
+/resources/verified-answers.json
+/resources/local-matching-answers.json
